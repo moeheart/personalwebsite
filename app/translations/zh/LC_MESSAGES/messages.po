@@ -42,6 +42,12 @@ msgstr "最后更新"
 msgid "December 2025"
 msgstr "2025年12月"
 
+msgid "ICP Record"
+msgstr "备案号"
+
+msgid "January 15, 2026"
+msgstr "2026年1月15日"
+
 # Index
 msgid "Welcome"
 msgstr "欢迎"
