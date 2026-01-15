@@ -1,0 +1,359 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jinhao-website\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-05 00:00+0000\n"
+"PO-Revision-Date: 2026-01-05 00:00+0000\n"
+"Last-Translator: AI Assistant <noreply@example.com>\n"
+"Language-Team: Chinese\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Navbar and titles
+msgid "Jinhao Zhao — Academic Website"
+msgstr "Jinhao Zhao — 学术个人网站"
+
+msgid "Jinhao Zhao"
+msgstr "赵金昊"
+
+msgid "Home"
+msgstr "主页"
+
+msgid "CV"
+msgstr "简历"
+
+msgid "Publications"
+msgstr "论文发表"
+
+msgid "Teaching"
+msgstr "教学"
+
+msgid "Contact"
+msgstr "联系我"
+
+msgid "All rights reserved"
+msgstr "版权所有"
+
+msgid "Last updated"
+msgstr "最后更新"
+
+msgid "December 2025"
+msgstr "2025年12月"
+
+# Index
+msgid "Welcome"
+msgstr "欢迎"
+
+msgid "I'm Jinhao Zhao, a researcher. This website shares my CV, publications, teaching, and contact info."
+msgstr "我是 Jinhao Zhao，从事科研工作。本站包含我的简历、论文发表与联系方式。"
+
+# CV page
+msgid "Curriculum Vitae"
+msgstr "简历"
+
+msgid "Download CV"
+msgstr "下载简历"
+
+msgid "Education"
+msgstr "教育背景"
+
+msgid "Experience"
+msgstr "工作经历"
+
+msgid "Ph.D., Your Field, Your University, Year"
+msgstr "博士，专业，学校，年份"
+
+msgid "M.S., Your Field, Your University, Year"
+msgstr "硕士，专业，学校，年份"
+
+msgid "B.S., Your Field, Your University, Year"
+msgstr "学士，专业，学校，年份"
+
+msgid "Position — Institution (Year–Year)"
+msgstr "职位 — 机构（年份–年份）"
+
+# Publications
+msgid "Paper Title 1"
+msgstr "论文标题 1"
+
+msgid "Journal/Conference, Year"
+msgstr "期刊/会议，年份"
+
+msgid "Paper Title 2"
+msgstr "论文标题 2"
+
+# Teaching
+msgid "Course 1 — Semester, Year"
+msgstr "课程 1 — 学期，年份"
+
+msgid "Course 2 — Semester, Year"
+msgstr "课程 2 — 学期，年份"
+
+# Contact
+msgid "Email"
+msgstr "邮箱"
+
+msgid "Office"
+msgstr "办公室地址"
+
+msgid "Phone"
+msgstr "电话"
+
+msgid "Washington University in St. Louis (WUSTL), Mckelvey Hall, Room 2040"
+msgstr "圣路易斯华盛顿大学（WUSTL）, Mckelvey Hall, Room 2040"
+
+# Short bio (English msgid with Chinese translation)
+msgid "I am a Ph.D. candidate in Computer Science at Washington University in St. Louis, advised by Prof. Kunal Agrawal. My research focuses on theoretical computer science, including parallel computing, distributed systems, and algorithms. I am a coauthor on papers at ECRTS, RTSS, PPoPP, and SPAA (Best Paper 2024). Previously, I worked on automatic speech recognition at Zhuiyi.ai and computer vision at Megvii, and I contribute to open-source (jx3bla)."
+msgstr "我是圣路易斯华盛顿大学计算机科学博士生，导师 Kunal Agrawal。研究方向聚焦理论计算机科学，包括并行计算、分布式系统与算法。论文发表于 ECRTS、RTSS、PPoPP，并在 SPAA 2024 获最佳论文。此前在 追一科技 从事语音识别（ASR）研究、在 旷视科技 从事计算机视觉研究，并参与开源项目（jx3bla）。"
+
+# Publication items (titles and venues)
+msgid "Faster Classification of Time-Series Input Streams"
+msgstr "更快速的时间序列输入流分类"
+
+msgid "Analysis of EDF for Real-Time Multiprocessor Systems with Resource Sharing"
+msgstr "含资源共享的实时多处理器系统中对最早截止时间优先算法的分析"
+
+msgid "IDK Cascades for Time-Series Input Streams"
+msgstr "时间序列输入流的“IDK”级联方法"
+
+msgid "Distributed Load Balancing in the Face of Reappearance Dependencies"
+msgstr "具有重现依赖的分布式负载均衡"
+
+msgid "Provably Good Randomized Strategies for Data Placement in Distributed Key-Value Stores"
+msgstr "分布式键值存储的可证优良随机策略"
+
+msgid "Understanding Interrelated Growth Mind-set and Academic Participation & Performance"
+msgstr "理解成长型思维和学术参与表现的相互关联"
+
+msgid "Quality Standards, Service Orientation, and Power in Airbnb and Couchsurfing"
+msgstr "Airbnb 与 Couchsurfing 的质量标准、服务导向与权力结构"
+
+msgid "ECRTS 2025"
+msgstr "ECRTS 2025"
+
+msgid "RTSS 2024"
+msgstr "RTSS 2024"
+
+msgid "SPAA 2024 (Best Paper)"
+msgstr "SPAA 2024（最佳论文）"
+
+msgid "PPoPP 2023"
+msgstr "PPoPP 2023"
+
+msgid "ASEE 2019"
+msgstr "ASEE 2019"
+
+msgid "Proc ACM HCI 2017"
+msgstr "Proc ACM HCI 2017"
+
+msgid "Links are placeholders; you can replace with real URLs later."
+msgstr "目前链接为占位符，你可稍后替换为真实地址。"
+
+# Publications metadata labels
+msgid "Authors"
+msgstr "作者"
+
+# ==== CV content blocks ====
+
+# CV contact block
+msgid "Tel: +1 (314)934-7449, +86 17888836939\nE-mail: jinhaoz@wustl.edu"
+msgstr "Tel: +86 17888836939, +1 (314)934-7449\nE-mail: jinhaoz@wustl.edu"
+
+# CV section headings
+msgid "Education Background"
+msgstr "教育背景"
+
+msgid "Research and Work Experiences"
+msgstr "科研与工作经历"
+
+msgid "Honors & Awards"
+msgstr "获奖经历"
+
+msgid "Talks"
+msgstr "学术报告"
+
+msgid "Community Involvement"
+msgstr "社区与开源贡献"
+
+# CV bodies (multi-line)
+msgid "" 
+"Washington University in St. Louis                             St. Louis, USA\n"
+"Mckelvey School of Engineering, Computer Science         (Expected Graduation: Nov. 2026)\n"
+"Ph.D. Student of Engineering in Computer Science and Technology     Aug. 2021-now\n"
+"\u2022  Research on theoretical computer science, including parallel computing, distributed systems, algorithms.\n"
+"\n"
+"Tsinghua University                                        Beijing, China\n"
+"Yaoclass, Institute for Interdisciplinary Information Sciences\n"
+"Bachelor of Engineering in Computer Science and Technology      Sep.2014-Jun.2018"
+msgstr "" 
+"圣路易斯华盛顿大学(Washington University in St. Louis)                      美国·圣路易斯\n"
+"Mckelvey 工程学院                                               (预计 2026 年 11 月毕业)\n"
+"计算机科学与技术 工程博士                                          2021 年 8 月至今\n"
+"\u2022  从事理论计算机科学研究，包括并行计算、分布式系统与算法等方向。\n"
+"\n"
+"清华大学                                                       中国·北京\n"
+"交叉信息研究院，姚班\n"
+"计算机科学与技术 工程学士                                         2014 年 9 月-2018 年 6 月"
+
+msgid "" 
+"Doctoral Research, Washington University in St. Louis                 Aug. 2021-now\n"
+"Advisor: Prof. Kunal Agrawal\n"
+"\u2022  Conducted researches on load balancing in database systems, designed algorithms for theoretical models,\n"
+"   and proved correctness. Results published in PPoPP and SPAA. The SPAA'24 paper received Best Paper Award.\n"
+"\n"
+"\u2022  Conducted researches on combining different classifiers in sequence, optimizing order to lower cost.\n"
+"   Reduced running time by ~29%% without introducing new models. Results published in RTSS and ECRTS.\n"
+"\n"
+"\u2022  Conducted several research on parallel algorithms, including paging, scheduling, cache adaptivity, with\n"
+"   competitive analysis outperforming existing ones.\n"
+"\n"
+"Zhuiyi.ai                                               Shenzhen, China\n"
+"Research on Automatic Speech Recognition                 Nov. 2019-Aug. 2021\n"
+"\u2022  Trained and optimized ASR models (Kaldi, Python/C++) for industrial data; with lattice phrase appending,\n"
+"   achieved 98%%+ accuracy in technical dialogs.\n"
+"\u2022  Applied high performance computing to reduce lag from 500+ms to <200ms.\n"
+"\n"
+"Ruyi.ai (Internship)                                      Beijing, China\n"
+"Research on Knowledge Graph and Data Mining               Feb. 2019-Aug. 2019\n"
+"\u2022  Built company risk detection by knowledge graph and financial product recommendation; outputs designed\n"
+"   for expert interpretability; applied in China CITIC Bank and Bank of China.\n"
+"\n"
+"Yaoclass, IIIS, Tsinghua University\n"
+"Machine Learning with Small Sample Size                   Mar. 2018-Jun. 2018\n"
+"Advisor: Prof. Chenye Wu\n"
+"\u2022  Trained SVM and large models on power grid datasets with weather conditions to predict outages;\n"
+"   Bachelor's thesis project.\n"
+"\n"
+"GroupLens, University of Minnesota\n"
+"Advisor: Prof. Haiyi Zhu\n"
+"Reputation System Bias                                    May. 2017-Sept. 2017\n"
+"\u2022  Developed parts of research website (front/back-end), optimized UI, added comment scraping, data collection,\n"
+"   and IAT features.\n"
+"\n"
+"Analysis of User Data on Airbnb and Couchsurfing          Mar. 2017-Apr. 2017\n"
+"\u2022  Built comprehensive public listing datasets via web scrapers; conducted quantitative tests to compare platforms.\n"
+"\n"
+"Megvii Technology Limited (Internship)                    Beijing, China\n"
+"Computer Vision Algorithms Based on Machine Learning      Aug. 2016-Dec. 2016\n"
+"\u2022  Worked on deep learning methods for tracking, re-identification, parsing, attributes; re-id result achieved SOTA\n"
+"   and summarized as an internal intent.\n"
+"\n"
+"Dept. of Computer Science, Tsinghua University\n"
+"Scheduling of Droplets on the Microfluid Chip             Mar. 2016-Dec. 2017\n"
+"Advisor: Prof. Hailong Yao\n"
+"\u2022  Designed scheduling algorithms with pseudo-code, graphics, and a program.\n"
+"\n"
+"Silver Medal in NOI (National Olympiad in Informatics), 2013"
+msgstr "" 
+"博士阶段研究，圣路易斯华盛顿大学                                 2021 年 8 月至今\n"
+"导师：Kunal Agrawal\n"
+"\u2022  研究数据库系统中的负载均衡，设计算法并证明正确性；成果发表于 PPoPP 与 SPAA；SPAA'24 获最佳论文奖。\n"
+"\n"
+"\u2022  研究分类器串行组合，通过优化顺序降低成本；在不引入新模型前提下将运行时间降约 29%%；成果发表于 RTSS 与 ECRTS。\n"
+"\n"
+"\u2022  并行算法研究（分页、调度、缓存自适应等），采用竞争分析并优于现有结果。\n"
+"\n"
+"追一科技（Zhuiyi.ai）                                         中国·深圳\n"
+"语音识别（ASR）研究                                         2019 年 11 月-2021 年 8 月\n"
+"\u2022  基于 Kaldi（Python/C++）训练与优化工业场景 ASR；通过向 lattice 追加短语在技术对话中达 98%%+ 准确率。\n"
+"\u2022  采用高性能计算方法将延迟由 500ms+ 降至 200ms 以下。\n"
+"\n"
+"海知智能（Ruyi.ai） 实习                                      中国·北京\n"
+"知识图谱与数据挖掘研究                                      2019 年 2 月-2019 年 8 月\n"
+"\u2022  构建企业风险检测与金融产品推荐，结果可供专家理解，落地于中信银行与中国银行。\n"
+"\n"
+"清华大学交叉信息研究院（姚班）\n"
+"小样本机器学习                                             2018 年 3 月-2018 年 6 月\n"
+"导师：吴辰烨\n"
+"\u2022  在电网数据集上训练 SVM 与大型模型，结合气象条件预测停电；本科毕设项目。\n"
+"\n"
+"明尼苏达大学 GroupLens 实验室\n"
+"导师：朱海一\n"
+"信誉系统偏见研究                                           2017 年 5 月-2017 年 9 月\n"
+"\u2022  参与网站前后端开发，优化界面，新增评论爬取、信息收集与 IAT 模块。\n"
+"\n"
+"Airbnb 与 Couchsurfing 用户数据分析                         2017 年 3 月-2017 年 4 月\n"
+"\u2022  编写爬虫构建公开房源数据集，并进行定量检验分析平台差异。\n"
+"\n"
+"旷视科技（Megvii） 实习                                      中国·北京\n"
+"基于机器学习的计算机视觉算法                                2016 年 8 月-2016 年 12 月\n"
+"\u2022  从事跟踪、重识别、人体解析与属性等方法研究；重识别结果曾达 SOTA，并形成内部方案。\n"
+"\n"
+"清华大学计算机系\n"
+"微流控芯片液滴调度                                         2016 年 3 月-2017 年 12 月\n"
+"导师：姚海龙\n"
+"\u2022  设计调度算法，并以伪代码、图示与程序呈现。\n"
+"\n"
+"全国信息学奥林匹克（NOI） 银牌，2013"
+
+msgid "" 
+"\u2022  Best Paper Award of ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), 2024\n"
+"\u2022  2nd Place of North American Collegiate Bridge, 2022\n"
+"\u2022  Tsinghua-Baidu Award for social work (with scholarship), 2015\n"
+"\u2022  Gold Medal in CMO (Chinese Mathematical Olympiad), 2013"
+msgstr "" 
+"\u2022  ACM 并行算法与体系结构研讨会（SPAA）Best Paper Award，2024\n"
+"\u2022  北美大学生桥牌锦标赛 第二名，2022\n"
+"\u2022  清华–百度社会工作奖（含奖学金），2015\n"
+"\u2022  中国数学奥林匹克（CMO） 金牌，2013"
+
+msgid "" 
+"Kunal Agrawal, Sanjoy K. Baruah, Zhishan Guo, Jing Li, Federico Reghenzani, Kecheng Yang, Jinhao Zhao:\n"
+"Faster Classification of Time-Series Input Streams. ECRTS 2025: 13:1-13:22\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Jeremy T. Fineman, Alberto Marchetti-Spaccamela, Jinhao Zhao:\n"
+"Analysis of EDF for Real-Time Multiprocessor Systems with Resource Sharing. ECRTS 2025: 15:1-15:26\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Alan Burns, Jinhao Zhao: IDK Cascades for Time-Series Input Streams.\n"
+"IEEE RTSS 2024: 83-95\n"
+"Kunal Agrawal, William Kuszmaul, Zhe Wang, Jinhao Zhao, Distributed Load Balancing in the Face of\n"
+"Reappearance Dependencies. Best paper of ACM SPAA 2024.\n"
+"Zhe Wang, Jinhao Zhao, Kunal Agrawal, etc., Provably Good Randomized Strategies for Data Placement in\n"
+"Distributed Key-Value Stores. PPoPP 2023\n"
+"Ziang Xiao, Shiliang Zuo, Jinhao Zhao, Wai-Tat Fu, etc., Understanding Interrelated Growth Mind-set and\n"
+"Academic Participation & Performance. ASEE 2019\n"
+"Maximilian A Klein, Jinhao Zhao, Jiajun Ni, Isaac Johnson, Benjamin Mako Hill, Haiyi Zhu, Quality Standards,\n"
+"Service Orientation, and Power in Airbnb and Couchsurfing. Proc ACM HCI 2017"
+msgstr "" 
+"Kunal Agrawal, Sanjoy K. Baruah, Zhishan Guo, Jing Li, Federico Reghenzani, Kecheng Yang, Jinhao Zhao:\n"
+"Faster Classification of Time-Series Input Streams. ECRTS 2025: 13:1-13:22\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Jeremy T. Fineman, Alberto Marchetti-Spaccamela, Jinhao Zhao:\n"
+"Analysis of EDF for Real-Time Multiprocessor Systems with Resource Sharing. ECRTS 2025: 15:1-15:26\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Alan Burns, Jinhao Zhao: IDK Cascades for Time-Series Input Streams.\n"
+"IEEE RTSS 2024: 83-95\n"
+"Kunal Agrawal, William Kuszmaul, Zhe Wang, Jinhao Zhao, Distributed Load Balancing in the Face of\n"
+"Reappearance Dependencies. ACM SPAA 2024 最佳论文。\n"
+"Zhe Wang, Jinhao Zhao, Kunal Agrawal, 等, Provably Good Randomized Strategies for Data Placement in\n"
+"Distributed Key-Value Stores. PPoPP 2023\n"
+"肖子昂, 左世亮, 赵金昊, 付伟达, 等, Brian S. Woodard, Understanding Interrelated Growth Mind-set and Academic\n"
+"Participation & Performance. ASEE 2019\n"
+"Maximilian A Klein, 赵金昊, 倪家俊, Isaac Johnson, Benjamin Mako Hill, 朱海一, Quality Standards, Service Orientation,\n"
+"and Power in Airbnb and Couchsurfing. Proc ACM HCI 2017"
+
+msgid "" 
+"Distributed Load Balancing in the Face of Reappearance Dependencies.\n"
+"Conference Talk. Nantes, France. SPAA 2024.\n"
+"Workshop Talk. Kolding, Demark. MAPSP 2024.\n"
+"Provably Good Randomized Strategies for Data Placement in Distributed Key-Value Stores.\n"
+"Conference Talk. Mont Royal, Canada. PPoPP 2023."
+msgstr "" 
+"Distributed Load Balancing in the Face of Reappearance Dependencies.\n"
+"国际会议报告，法国·南特. SPAA 2024.\n"
+"研讨会报告，丹麦·科灵. MAPSP 2024.\n"
+"Provably Good Randomized Strategies for Data Placement in Distributed Key-Value Stores.\n"
+"国际会议报告，加拿大·蒙特利尔，PPoPP 2023."
+
+msgid "" 
+"Key member in bridge club, Washington University in St. Louis        Aug. 2021-now\n"
+"\u2022  Mentored the team as senior player, joined weekly activities.\n"
+"\u2022  Participated in tournaments and contests from 2022 to 2025.\n"
+"Open-source code developer, github.com/moeheart/jx3bla              Sept. 2021-now\n"
+"\u2022  A battle log analyzer for a WoW-like MMORPG, providing detailed data and comparison for users.\n"
+"\u2022  Maintains 1k+ active users and processed ~1M logs."
+msgstr "" 
+"华盛顿大学圣路易斯校区桥牌俱乐部 核心成员                            2021 年 8 月至今\n"
+"\u2022  作为资深选手指导队伍，参与每周活动。\n"
+"\u2022  参与 2022–2025 年期间的多项比赛与锦标赛。\n"
+"开源项目：jx3bla 开发者（github.com/moeheart/jx3bla）                2021 年 9 月至今\n"
+"\u2022  面向类魔兽 MMORPG 的战斗日志分析工具，提供详细数据与对比。\n"
+"\u2022  维护 1000+ 活跃用户，累计处理约 100 万条日志。"

@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+{% block content %}
+<section>
+  <h1>{{ _('Curriculum Vitae') }}</h1>
+  {% if locale.startswith('zh') and zh_pdf_url %}
+    <p>{{ _('Download CV') }}: <a href="{{ zh_pdf_url }}" target="_blank">PDF</a></p>
+  {% elif en_pdf_url %}
+    <p>{{ _('Download CV') }}: <a href="{{ en_pdf_url }}" target="_blank">PDF</a></p>
+  {% endif %}
+
+  <h2>{{ _('Jinhao Zhao') }}</h2>
+  <div class="prewrap">{{ _("Tel: +1 (314)934-7449, +86 17888836939\nE-mail: jinhaoz@wustl.edu")|safe }}</div>
+
+  <h2>{{ _('Education Background') }}</h2>
+  <div class="prewrap">{{ _(
+"Washington University in St. Louis                             St. Louis, USA\n"
+"Mckelvey School of Engineering, Computer Science         (Expected Graduation: Nov. 2026)\n"
+"Ph.D. Student of Engineering in Computer Science and Technology     Aug. 2021-now\n"
+"\u2022  Research on theoretical computer science, including parallel computing, distributed systems, algorithms.\n\n"
+"Tsinghua University                                        Beijing, China\n"
+"Yaoclass, Institute for Interdisciplinary Information Sciences\n"
+"Bachelor of Engineering in Computer Science and Technology      Sep.2014-Jun.2018"
+  )|safe }}</div>
+
+  <h2>{{ _('Research and Work Experiences') }}</h2>
+  <div class="prewrap">{{ _(
+"Doctoral Research, Washington University in St. Louis                 Aug. 2021-now\n"
+"Advisor: Prof. Kunal Agrawal\n"
+"\u2022  Conducted researches on load balancing in database systems, designed algorithms for theoretical models,\n"
+"   and proved correctness. Results published in PPoPP and SPAA. The SPAA'24 paper received Best Paper Award.\n\n"
+"\u2022  Conducted researches on combining different classifiers in sequence, optimizing order to lower cost.\n"
+"   Reduced running time by ~29%% without introducing new models. Results published in RTSS and ECRTS.\n\n"
+"\u2022  Conducted several research on parallel algorithms, including paging, scheduling, cache adaptivity, with\n"
+"   competitive analysis outperforming existing ones.\n\n"
+"Zhuiyi.ai                                               Shenzhen, China\n"
+"Research on Automatic Speech Recognition                 Nov. 2019-Aug. 2021\n"
+"\u2022  Trained and optimized ASR models (Kaldi, Python/C++) for industrial data; with lattice phrase appending,\n"
+"   achieved 98%%+ accuracy in technical dialogs.\n"
+"\u2022  Applied high performance computing to reduce lag from 500+ms to <200ms.\n\n"
+"Ruyi.ai (Internship)                                      Beijing, China\n"
+"Research on Knowledge Graph and Data Mining               Feb. 2019-Aug. 2019\n"
+"\u2022  Built company risk detection by knowledge graph and financial product recommendation; outputs designed\n"
+"   for expert interpretability; applied in China CITIC Bank and Bank of China.\n\n"
+"Yaoclass, IIIS, Tsinghua University\n"
+"Machine Learning with Small Sample Size                   Mar. 2018-Jun. 2018\n"
+"Advisor: Prof. Chenye Wu\n"
+"\u2022  Trained SVM and large models on power grid datasets with weather conditions to predict outages;\n"
+"   Bachelor's thesis project.\n\n"
+"GroupLens, University of Minnesota\n"
+"Advisor: Prof. Haiyi Zhu\n"
+"Reputation System Bias                                    May. 2017-Sept. 2017\n"
+"\u2022  Developed parts of research website (front/back-end), optimized UI, added comment scraping, data collection,\n"
+"   and IAT features.\n\n"
+"Analysis of User Data on Airbnb and Couchsurfing          Mar. 2017-Apr. 2017\n"
+"\u2022  Built comprehensive public listing datasets via web scrapers; conducted quantitative tests to compare platforms.\n\n"
+"Megvii Technology Limited (Internship)                    Beijing, China\n"
+"Computer Vision Algorithms Based on Machine Learning      Aug. 2016-Dec. 2016\n"
+"\u2022  Worked on deep learning methods for tracking, re-identification, parsing, attributes; re-id result achieved SOTA\n"
+"   and summarized as an internal intent.\n\n"
+"Dept. of Computer Science, Tsinghua University\n"
+"Scheduling of Droplets on the Microfluid Chip             Mar. 2016-Dec. 2017\n"
+"Advisor: Prof. Hailong Yao\n"
+"\u2022  Designed scheduling algorithms with pseudo-code, graphics, and a program.\n\n"
+"Silver Medal in NOI (National Olympiad in Informatics), 2013"
+  )|safe }}</div>
+
+  <h2>{{ _('Honors & Awards') }}</h2>
+  <div class="prewrap">{{ _(
+"\u2022  Best Paper Award of ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), 2024\n"
+"\u2022  2nd Place of North American Collegiate Bridge, 2022\n"
+"\u2022  Tsinghua-Baidu Award for social work (with scholarship), 2015\n"
+"\u2022  Gold Medal in CMO (Chinese Mathematical Olympiad), 2013"
+  )|safe }}</div>
+
+  <h2>{{ _('Publications') }}</h2>
+  <div class="prewrap">{{ _(
+"Kunal Agrawal, Sanjoy K. Baruah, Zhishan Guo, Jing Li, Federico Reghenzani, Kecheng Yang, Jinhao Zhao:\n"
+"Faster Classification of Time-Series Input Streams. ECRTS 2025: 13:1-13:22\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Jeremy T. Fineman, Alberto Marchetti-Spaccamela, Jinhao Zhao:\n"
+"Analysis of EDF for Real-Time Multiprocessor Systems with Resource Sharing. ECRTS 2025: 15:1-15:26\n"
+"Kunal Agrawal, Sanjoy K. Baruah, Alan Burns, Jinhao Zhao: IDK Cascades for Time-Series Input Streams.\n"
+"IEEE RTSS 2024: 83-95\n"
+"Kunal Agrawal, William Kuszmaul, Zhe Wang, Jinhao Zhao, Distributed Load Balancing in the Face of\n"
+"Reappearance Dependencies. Best paper of ACM SPAA 2024.\n"
+"Zhe Wang, Jinhao Zhao, Kunal Agrawal, etc., Provably Good Randomized Strategies for Data Placement in\n"
+"Distributed Key-Value Stores. PPoPP 2023\n"
+"Ziang Xiao, Shiliang Zuo, Jinhao Zhao, Wai-Tat Fu, etc., Understanding Interrelated Growth Mind-set and\n"
+"Academic Participation & Performance. ASEE 2019\n"
+"Maximilian A Klein, Jinhao Zhao, Jiajun Ni, Isaac Johnson, Benjamin Mako Hill, Haiyi Zhu, Quality Standards,\n"
+"Service Orientation, and Power in Airbnb and Couchsurfing. Proc ACM HCI 2017"
+  )|safe }}</div>
+
+  <h2>{{ _('Talks') }}</h2>
+  <div class="prewrap">{{ _(
+"Distributed Load Balancing in the Face of Reappearance Dependencies.\n"
+"Conference Talk. Nantes, France. SPAA 2024.\n"
+"Workshop Talk. Kolding, Demark. MAPSP 2024.\n"
+"Provably Good Randomized Strategies for Data Placement in Distributed Key-Value Stores.\n"
+"Conference Talk. Mont Royal, Canada. PPoPP 2023."
+  )|safe }}</div>
+
+  <h2>{{ _('Community Involvement') }}</h2>
+  <div class="prewrap">{{ _(
+"Key member in bridge club, Washington University in St. Louis        Aug. 2021-now\n"
+"\u2022  Mentored the team as senior player, joined weekly activities.\n"
+"\u2022  Participated in tournaments and contests from 2022 to 2025.\n"
+"Open-source code developer, github.com/moeheart/jx3bla              Sept. 2021-now\n"
+"\u2022  A battle log analyzer for a WoW-like MMORPG, providing detailed data and comparison for users.\n"
+"\u2022  Maintains 1k+ active users and processed ~1M logs."
+  )|safe }}</div>
+</section>
+{% endblock %}
