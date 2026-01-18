@@ -27,6 +27,9 @@ msgstr "简历"
 msgid "Publications"
 msgstr "论文发表"
 
+msgid "Projects"
+msgstr "作品集"
+
 msgid "Teaching"
 msgstr "教学"
 
@@ -109,6 +112,18 @@ msgstr "电话"
 
 msgid "Washington University in St. Louis (WUSTL), Mckelvey Hall, Room 2040"
 msgstr "圣路易斯华盛顿大学（WUSTL）, Mckelvey Hall, Room 2040"
+
+msgid "Battle log analyzer \"jx3bla\""
+msgstr "战斗日志分析工具 \"jx3bla\""
+
+msgid "An open-source battle log analyzer for a WoW-like MMORPG, providing detailed data and comparison for players."
+msgstr "一个面向类魔兽 MMORPG 的开源战斗日志分析工具，为玩家提供详细数据与对比。"
+
+msgid "This academic website"
+msgstr "本学术个人网站"
+
+msgid "A bilingual academic homepage built with Flask and Flask-Babel, featuring publications, CV links, and contact information."
+msgstr "使用 Flask 与 Flask-Babel 搭建的中英文学术主页，包含论文列表、简历下载与联系方式。"
 
 # Short bio (English msgid with Chinese translation)
 msgid "I am a Ph.D. candidate in Computer Science at Washington University in St. Louis, advised by Prof. Kunal Agrawal. My research focuses on theoretical computer science, including parallel computing, distributed systems, and algorithms. I am a coauthor on papers at ECRTS, RTSS, PPoPP, and SPAA (Best Paper 2024). Previously, I worked on automatic speech recognition at Zhuiyi.ai and computer vision at Megvii, and I contribute to open-source (jx3bla)."

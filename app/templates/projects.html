@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<section>
+  <h1>{{ _('Projects') }}</h1>
+  <ul class="pub-list">
+    <li class="pub-item">
+      <a class="pub-link" href="https://github.com/moeheart/jx3bla" target="_blank" rel="noopener noreferrer">{{ _('Battle log analyzer "jx3bla"') }}</a>
+      <p class="pub-authors">{{ _('An open-source battle log analyzer for a WoW-like MMORPG, providing detailed data and comparison for players.') }}</p>
+    </li>
+    <li class="pub-item">
+      <a class="pub-link" href="/" target="_blank" rel="noopener noreferrer">{{ _('This academic website') }}</a>
+      <p class="pub-authors">{{ _('A bilingual academic homepage built with Flask and Flask-Babel, featuring publications, CV links, and contact information.') }}</p>
+    </li>
+  </ul>
+</section>
+{% endblock %}

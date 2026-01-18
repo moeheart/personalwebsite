@@ -78,6 +78,11 @@ def publications():
     return render_template('publications.html')
 
 
+@bp.route('/projects')
+def projects():
+    return render_template('projects.html')
+
+
 # Teaching page removed
 
 
