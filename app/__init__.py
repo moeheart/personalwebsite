@@ -1,6 +1,6 @@
 from flask import Flask, request, session, current_app
-from flask_babel import Babel
-from flask_babel import get_locale
+from flask_babel import Babel, get_locale, format_date
+from datetime import date
 
 babel = Babel()
 
@@ -31,8 +31,14 @@ def create_app():
     @app.context_processor
     def inject_i18n():
         try:
-            return {"current_locale": str(get_locale())}
+            return {
+                "current_locale": str(get_locale()),
+                "last_updated": format_date(date.today()),
+            }
         except Exception:
-            return {"current_locale": app.config.get("BABEL_DEFAULT_LOCALE", "en")}
+            return {
+                "current_locale": app.config.get("BABEL_DEFAULT_LOCALE", "en"),
+                "last_updated": date.today().strftime("%Y-%m-%d"),
+            }
 
     return app

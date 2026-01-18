@@ -125,6 +125,30 @@ msgstr "本学术个人网站"
 msgid "A bilingual academic homepage built with Flask and Flask-Babel, featuring publications, CV links, and contact information."
 msgstr "使用 Flask 与 Flask-Babel 搭建的中英文学术主页，包含论文列表、简历下载与联系方式。"
 
+msgid "JX3 Healer Simulator (\"jx3arena\")"
+msgstr "剑三治疗模拟器（暂名，jx3arena）"
+
+msgid "A web-based recreation of most core systems in \"JX3\" (Jian Wang 3), focusing on healer skills and multiplayer practice. It helps players train healing rotations at low cost and explore some MMORPG mechanics."
+msgstr "一个将《剑网3》核心机制复现到网页上的项目，重点实现治疗职业技能并支持多人联机，为玩家提供低成本的治疗练习环境，并用于探索部分 MMORPG 机制。"
+
+msgid "Lightup in a Circle"
+msgstr "环形点灯游戏（Lightup in a Circle）"
+
+msgid "A small puzzle game where you flip lights on a circle until all are lit, reproducing a specific mechanic from \"JX3\" to help players understand it offline."
+msgstr "一个在环形翻转规则下点亮所有灯的小游戏，复刻《剑网3》中的同款机制，方便玩家在离线场景下理解和练习。"
+
+msgid "JX3 Raid Auction Assistant (\"jx3auction\")"
+msgstr "剑三拍团助手（jx3auction）"
+
+msgid "A web-based assistant that improves the raid auction and loot distribution mode in \"JX3\", supporting synchronized online bidding across participants. Most features have since been integrated into the game, so the site now mainly serves as an archive."
+msgstr "一个改进《剑网3》拍团分配模式的网页助手，支持多人在线拍卖装备并同步出价。由于相关功能已大部分合并进游戏内，当前网页主要作为历史存档保留。"
+
+msgid "JX3 Treasure Hunt (\"jx3ph\")"
+msgstr "剑三寻宝（jx3ph）"
+
+msgid "An online puzzle contest themed around \"JX3\", including both problem statements and answer validation. The event was held in June 2024 and is now concluded."
+msgstr "一个以《剑网3》为主题的线上解谜比赛，包含题目展示与答案验证流程，活动于 2024 年 6 月举办，目前已结束。"
+
 # Short bio (English msgid with Chinese translation)
 msgid "I am a Ph.D. candidate in Computer Science at Washington University in St. Louis, advised by Prof. Kunal Agrawal. My research focuses on theoretical computer science, including parallel computing, distributed systems, and algorithms. I am a coauthor on papers at ECRTS, RTSS, PPoPP, and SPAA (Best Paper 2024). Previously, I worked on automatic speech recognition at Zhuiyi.ai and computer vision at Megvii, and I contribute to open-source (jx3bla)."
 msgstr "我是圣路易斯华盛顿大学计算机科学博士生，导师 Kunal Agrawal。研究方向聚焦理论计算机科学，包括并行计算、分布式系统与算法。论文发表于 ECRTS、RTSS、PPoPP，并在 SPAA 2024 获最佳论文。此前在 追一科技 从事语音识别（ASR）研究、在 旷视科技 从事计算机视觉研究，并参与开源项目（jx3bla）。"
