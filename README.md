@@ -40,6 +40,13 @@ python run.py
 ```
 Then open http://127.0.0.1:5000 in your browser.
 
+To display the site build date in the footer, set `BUILD_DATE` before starting the app:
+```powershell
+$env:BUILD_DATE="2026-05-10"
+python run.py
+```
+If `BUILD_DATE` is not set, the app uses the date when the Flask app is created.
+
 ## Language switching
 - Use the top-right links (English | 中文)
 - English is default. Your selection is remembered in the session.

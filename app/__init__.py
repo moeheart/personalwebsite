@@ -1,8 +1,19 @@
+import os
 from flask import Flask, request, session, current_app
 from flask_babel import Babel, get_locale, format_date
 from datetime import date
 
 babel = Babel()
+
+
+def _build_date():
+    value = os.environ.get("BUILD_DATE")
+    if value:
+        try:
+            return date.fromisoformat(value[:10])
+        except ValueError:
+            pass
+    return date.today()
 
 
 def create_app():
@@ -12,6 +23,7 @@ def create_app():
         BABEL_DEFAULT_LOCALE="en",
         BABEL_DEFAULT_TIMEZONE="UTC",
         LANGUAGES={"en": "English", "zh": "中文"},
+        BUILD_DATE=_build_date(),
     )
 
     def _select_locale():
@@ -33,12 +45,12 @@ def create_app():
         try:
             return {
                 "current_locale": str(get_locale()),
-                "last_updated": format_date(date.today()),
+                "last_updated": format_date(app.config["BUILD_DATE"]),
             }
         except Exception:
             return {
                 "current_locale": app.config.get("BABEL_DEFAULT_LOCALE", "en"),
-                "last_updated": date.today().strftime("%Y-%m-%d"),
+                "last_updated": app.config["BUILD_DATE"].strftime("%Y-%m-%d"),
             }
 
     return app

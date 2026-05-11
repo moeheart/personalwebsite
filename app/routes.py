@@ -5,6 +5,11 @@ import shutil
 
 bp = Blueprint('main', __name__)
 
+CV_PDF_FILENAMES = {
+    'zh': 'CV-JinhaoZhao-May2026-zh.pdf',
+    'en': 'CV-JinhaoZhao-May2026-en.pdf',
+}
+
 
 @bp.route('/')
 def index():
@@ -16,10 +21,12 @@ def index():
 
 def _cv_pdf_urls():
     static_dir = os.path.join(current_app.root_path, 'static', 'cv')
-    zh_pdf_fs = os.path.join(static_dir, 'CV-JinhaoZhao-Dec2025-zh.pdf')
-    en_pdf_fs = os.path.join(static_dir, 'CV-JinhaoZhao-Dec2025-en.pdf')
-    zh_pdf_url = url_for('static', filename='cv/CV-JinhaoZhao-Dec2025-zh.pdf') if os.path.exists(zh_pdf_fs) else None
-    en_pdf_url = url_for('static', filename='cv/CV-JinhaoZhao-Dec2025-en.pdf') if os.path.exists(en_pdf_fs) else None
+    zh_pdf_name = CV_PDF_FILENAMES['zh']
+    en_pdf_name = CV_PDF_FILENAMES['en']
+    zh_pdf_fs = os.path.join(static_dir, zh_pdf_name)
+    en_pdf_fs = os.path.join(static_dir, en_pdf_name)
+    zh_pdf_url = url_for('static', filename=f'cv/{zh_pdf_name}') if os.path.exists(zh_pdf_fs) else None
+    en_pdf_url = url_for('static', filename=f'cv/{en_pdf_name}') if os.path.exists(en_pdf_fs) else None
     return zh_pdf_url, en_pdf_url
 
 

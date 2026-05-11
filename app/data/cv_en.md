@@ -91,6 +91,8 @@ Tsinghua-Baidu Award for social work (with scholarship), 2015
   Gold Medal in in CMO (Chinese Mathematical Olympiad), 2013
 
 Publications
+Kunal  Agrawal,  Tung  Duc  Thai,  Jinhao  Zhao:  Semi-Clairvoyant  Scheduling  for  Jobs  with  Multiple
+Criticalities. Euromicro Conference on Real-Time Systems (ECRTS) 2026: 23:1-23:22
 Kunal Agrawal, Sanjoy K. Baruah, Zhishan Guo, Jing Li, Federico Reghenzani, Kecheng Yang, Jinhao Zhao:
 Faster  Classification  of  Time-Series  Input  Streams.  Euromicro  Conference  on  Real-Time  Systems  (ECRTS)
 2025: 13:1-13:22

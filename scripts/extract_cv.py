@@ -9,7 +9,7 @@ STATIC_CV_DIR = os.path.join(ROOT, "app", "static", "cv")
 
 
 def default_pdf_name(lang: str) -> str:
-    return f"CV-JinhaoZhao-Dec2025-{lang}.pdf"
+    return f"CV-JinhaoZhao-May2026-{lang}.pdf"
 
 
 def locate_pdf(lang: str, explicit: str | None) -> str | None:

@@ -73,6 +73,8 @@ SOTA，并被整理为公司内部技术方案。
   中国数学奥林匹克（CMO） 金牌，2013
   全国信息学奥林匹克（NOI） 银牌，2013
 论文发表
+Kunal  Agrawal,  Tung  Duc  Thai,  Jinhao  Zhao:  Semi-Clairvoyant  Scheduling  for  Jobs  with  Multiple
+Criticalities. Euromicro Conference on Real-Time Systems (ECRTS) 2026: 23:1-23:22
 Kunal Agrawal, Sanjoy K. Baruah, Zhishan Guo, Jing Li, Federico Reghenzani, Kecheng Yang, Jinhao Zhao:
 Faster  Classification  of  Time-Series  Input  Streams.  Euromicro  Conference  on  Real-Time  Systems  (ECRTS)
 2025: 13:1-13:22
