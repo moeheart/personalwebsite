@@ -6,8 +6,8 @@ import shutil
 bp = Blueprint('main', __name__)
 
 CV_PDF_FILENAMES = {
-    'zh': 'CV-JinhaoZhao-May2026-zh.pdf',
-    'en': 'CV-JinhaoZhao-May2026-en.pdf',
+    'zh': 'CV-JinhaoZhao-Aug2026-zh.pdf',
+    'en': 'CV-JinhaoZhao-Aug2026-en.pdf',
 }
 
 
