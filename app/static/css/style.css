@@ -19,6 +19,10 @@ body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Ro
 .profile-section { display:flex; justify-content:center; margin: 1rem 0 1.5rem; }
 .profile-img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 1px solid #eee; }
 .profile-left { float:left; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 1px solid #eee; margin: 0 1rem 1rem 0; }
+.resume-links { display:flex; flex-wrap:wrap; gap:.75rem; list-style:none; padding:0; margin:0; }
+.resume-link { display:inline-block; padding:.55rem .85rem; border-radius:.35rem; color:#fff; background:var(--accent); text-decoration:none; }
+.resume-link:hover { background:#1f568c; }
+.resume-link:focus-visible { outline:3px solid rgba(43, 108, 176, .3); outline-offset:2px; }
 .pub-list { list-style:none; padding:0; margin: 0; }
 .pub-item { padding:.75rem 0; border-bottom: 1px solid #eee; }
 .pub-link { color: var(--accent); text-decoration: none; }

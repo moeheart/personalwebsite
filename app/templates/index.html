@@ -10,12 +10,22 @@
 "I am a Ph.D. candidate in Computer Science at Washington University in St. Louis, advised by Prof. Kunal Agrawal. My research focuses on theoretical computer science, including parallel computing, distributed systems, and algorithms. I am a coauthor on papers at ECRTS, RTSS, PPoPP, and SPAA; our ECRTS 2026 paper received the Outstanding Paper Award, and our SPAA 2024 paper received the Best Paper Award. Since June 2026, I have been an E-commerce Recommendation Algorithm Intern at TikTok Inc. in Seattle, where I collect and analyze online data for e-commerce cold-start scenarios and train models for uplift modeling tasks. Previously, I worked on automatic speech recognition at Zhuiyi.ai and computer vision at Megvii, and I contribute to open-source (jx3bla)."
   ) }}</p>
 
-  <h2 style="clear: both;">{{ _('Curriculum Vitae') }}</h2>
-  <ul>
-    {% if locale.startswith('zh') and zh_pdf_url %}
-      <li><a href="{{ zh_pdf_url }}" target="_blank">{{ _('Download CV') }}</a></li>
-    {% elif en_pdf_url %}
-      <li><a href="{{ en_pdf_url }}" target="_blank">{{ _('Download CV') }}</a></li>
+  <h2 id="resume" style="clear: both;">{{ _('Resume') }}</h2>
+  <ul class="resume-links">
+    {% if locale.startswith('zh') %}
+      {% if zh_resume_url %}
+        <li><a class="resume-link" href="{{ zh_resume_url }}" target="_blank" rel="noopener noreferrer">{{ _('Chinese Resume (PDF)') }}</a></li>
+      {% endif %}
+      {% if en_resume_url %}
+        <li><a class="resume-link" href="{{ en_resume_url }}" target="_blank" rel="noopener noreferrer">{{ _('English Resume (PDF)') }}</a></li>
+      {% endif %}
+    {% else %}
+      {% if en_resume_url %}
+        <li><a class="resume-link" href="{{ en_resume_url }}" target="_blank" rel="noopener noreferrer">{{ _('English Resume (PDF)') }}</a></li>
+      {% endif %}
+      {% if zh_resume_url %}
+        <li><a class="resume-link" href="{{ zh_resume_url }}" target="_blank" rel="noopener noreferrer">{{ _('Chinese Resume (PDF)') }}</a></li>
+      {% endif %}
     {% endif %}
   </ul>
 </section>
