@@ -21,9 +21,6 @@ msgstr "赵金昊"
 msgid "Home"
 msgstr "主页"
 
-msgid "Resume"
-msgstr "简历"
-
 msgid "CV"
 msgstr "简历"
 
@@ -68,11 +65,14 @@ msgstr "简历"
 msgid "Download CV"
 msgstr "下载简历"
 
-msgid "English Resume (PDF)"
-msgstr "英文简历（PDF）"
+msgid "CV & Resume"
+msgstr "学术简历与求职简历"
 
-msgid "Chinese Resume (PDF)"
-msgstr "中文简历（PDF）"
+msgid "CV (PDF)"
+msgstr "学术简历（PDF）"
+
+msgid "Resume (PDF)"
+msgstr "求职简历（PDF）"
 
 msgid "Education"
 msgstr "教育背景"

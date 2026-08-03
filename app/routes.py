@@ -5,6 +5,11 @@ import shutil
 
 bp = Blueprint('main', __name__)
 
+CV_PDF_FILENAMES = {
+    'zh': 'CV-JinhaoZhao-Aug2026-zh.pdf',
+    'en': 'CV-JinhaoZhao-Aug2026-en.pdf',
+}
+
 RESUME_PDF_FILENAMES = {
     'zh': 'Resume-JinhaoZhao-zh.pdf',
     'en': 'Resume-JinhaoZhao-en.pdf',
@@ -13,11 +18,14 @@ RESUME_PDF_FILENAMES = {
 
 @bp.route('/')
 def index():
-    zh_resume_url, en_resume_url = _resume_pdf_urls()
+    zh_cv_url, en_cv_url = _pdf_urls('cv', CV_PDF_FILENAMES)
+    zh_resume_url, en_resume_url = _pdf_urls('resume', RESUME_PDF_FILENAMES)
     profile_image_url = _profile_image_url()
     locale = str(get_locale())
     return render_template(
         'index.html',
+        zh_cv_url=zh_cv_url,
+        en_cv_url=en_cv_url,
         zh_resume_url=zh_resume_url,
         en_resume_url=en_resume_url,
         profile_image_url=profile_image_url,
@@ -25,14 +33,14 @@ def index():
     )
 
 
-def _resume_pdf_urls():
-    static_dir = os.path.join(current_app.root_path, 'static', 'resume')
-    zh_pdf_name = RESUME_PDF_FILENAMES['zh']
-    en_pdf_name = RESUME_PDF_FILENAMES['en']
+def _pdf_urls(directory, filenames):
+    static_dir = os.path.join(current_app.root_path, 'static', directory)
+    zh_pdf_name = filenames['zh']
+    en_pdf_name = filenames['en']
     zh_pdf_fs = os.path.join(static_dir, zh_pdf_name)
     en_pdf_fs = os.path.join(static_dir, en_pdf_name)
-    zh_pdf_url = url_for('static', filename=f'resume/{zh_pdf_name}') if os.path.exists(zh_pdf_fs) else None
-    en_pdf_url = url_for('static', filename=f'resume/{en_pdf_name}') if os.path.exists(en_pdf_fs) else None
+    zh_pdf_url = url_for('static', filename=f'{directory}/{zh_pdf_name}') if os.path.exists(zh_pdf_fs) else None
+    en_pdf_url = url_for('static', filename=f'{directory}/{en_pdf_name}') if os.path.exists(en_pdf_fs) else None
     return zh_pdf_url, en_pdf_url
 
 
